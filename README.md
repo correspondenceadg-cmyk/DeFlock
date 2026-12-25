@@ -4,14 +4,14 @@ A game about how rules become cages.
 
 You write the sacred text of a new religion. Every verse is a
 constraint. Every constraint binds you. Survive a year without your
-own scripture destroying you — or your followers discovering that
+own scripture destroying you, or your followers discovering that
 you were the biggest heretic in it.
 
 ## Status: Slice 1
 
 Runnable APK. Campaign auto-starts, turn 1 renders, options
 resolve, event log populates, scenes cycle across all 12
-archetypes. No drift, no doctrines, no factions yet — those land
+archetypes. No drift, no doctrines, no factions yet, those land
 in later slices.
 
 ## Layout
